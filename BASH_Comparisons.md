@@ -1,5 +1,5 @@
-BASH_Comparisons
-
+# BASH_Comparisons
+```
 #!/bin/bash
 
 # get a number between 1 and 4 advanced
@@ -15,4 +15,5 @@ if
 else 
   echo "you have made a mistake"
 fi
+```
 
